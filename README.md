@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/portfolio-banner.svg" alt="NTKhoii portfolio banner: Data Engineering" width="1120">
+</p>
+
 # Hi, I'm Trọng Khôi Nguyễn 👋
 
 **Data Engineering | Batch ELT · Streaming Analytics · Data Quality**
@@ -6,7 +10,9 @@ I build batch and streaming pipelines with Python and SQL. My projects focus on 
 
 [LinkedIn](https://www.linkedin.com/in/tr%E1%BB%8Dng-kh%C3%B4i-nguy%E1%BB%85n-194698219/) · [Email](mailto:trongkhoi2432005@gmail.com)
 
-## Featured projects
+---
+
+## 🚀 Featured projects
 
 ### [Glamira E-commerce Data Pipeline](https://github.com/NTKhoii/glamira-data-pipeline)
 **Batch ELT · MongoDB → Cloud Storage → BigQuery → dbt → Looker Studio**
@@ -26,7 +32,9 @@ I build batch and streaming pipelines with Python and SQL. My projects focus on 
 - Built Bronze, Silver, and Gold layers using synthetic clickstream data, including late arrivals and malformed events.
 - Used watermarks and event-ID deduplication, routed malformed records to a dead-letter table, and used Delta `MERGE` for idempotent micro-batch upserts.
 
-## Core tools
+---
+
+## 🧰 Core tools
 
 - **Languages:** Python, SQL
 - **Processing and orchestration:** Spark, Kafka, Airflow, dbt
